@@ -4,13 +4,13 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Pablo Rubia Arias · Software Engineer · DevOps &amp; Automation</title>
-  <meta name="description" content="Portfolio of Pablo Rubia Arias, Software Engineer focused on DevOps and automation: production projects on Linux/VPS, Google Cloud and Supabase." />
+  <meta name="description" content="Portfolio of Pablo Rubia Arias, Software Engineer focused on DevOps and automation: projects on Linux/VPS, Google Cloud and Supabase." />
   <link rel="canonical" href="https://pablo-rub.github.io/" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0e14'/%3E%3Ctext x='32' y='42' font-size='30' font-family='Arial' font-weight='700' fill='%2360a5fa' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Pablo Rubia Arias" />
   <meta property="og:title" content="Pablo Rubia Arias · Software Engineer · DevOps &amp; Automation" />
-  <meta property="og:description" content="Production projects on Linux/VPS, Google Cloud and Supabase. Automation, CI/CD and reliable systems." />
+  <meta property="og:description" content="Projects on Linux/VPS, Google Cloud and Supabase. Automation, CI/CD and reliable systems." />
   <meta property="og:url" content="https://pablo-rub.github.io/" />
   <meta property="og:image" content="https://pablo-rub.github.io/assets/pokeradartcg.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -134,7 +134,7 @@
     <section class="hero" style="margin-top:0">
       <div class="hero-card">
         <h1>I build and run software that works on its own.</h1>
-        <p>Software Engineer with a Master's in DevOps, focused on automation, CI/CD, cloud and reliable systems. Alongside my work at NTT DATA, I develop and operate my own products in production, from the Linux server and backups to the Google Cloud pipelines. Málaga, Spain.</p>
+        <p>Software Engineer with a Master's in DevOps, focused on automation, CI/CD, cloud and reliable systems. Alongside my work at NTT DATA, I build and operate my own products, from the Linux server and backups of a live price comparator to mobile releases and Google Cloud pipelines. Málaga, Spain.</p>
         <div class="cta">
           <a class="btn" href="https://www.linkedin.com/in/pablo-rubia-arias-b25576291" target="_blank" rel="noopener">LinkedIn</a>
           <a class="btn" href="mailto:pabloruar03@gmail.com">Email me</a>
@@ -148,7 +148,7 @@
         <div class="tl-axis"><div></div><div class="tl-ticks"><span>Oct 24</span><span>Jan 25</span><span>Apr 25</span><span>Jul 25</span><span>Oct 25</span><span>Jan 26</span><span>Apr 26</span><span>Jul 26</span><span>Oct 26</span></div></div>
         <div class="tl-row">
           <a class="tl-label" href="#traineracademy">Trainer Academy<small>Final degree project</small></a>
-          <div class="tl-track"><div class="tl-bar proj" style="grid-column:1 / 27">Oct 2024 – present</div></div>
+          <div class="tl-track"><div class="tl-bar proj" style="grid-column:1 / 27">Oct 2024 – Nov 2026</div></div>
         </div>
         <div class="tl-row">
           <a class="tl-label" href="#education">Software Engineering<small>Universidad de Málaga</small></a>
@@ -179,7 +179,7 @@
     </section>
 
     <section id="projects">
-      <div class="section-title"><span class="dot"></span><h2>Projects in production</h2></div>
+      <div class="section-title"><span class="dot"></span><h2>Projects</h2></div>
       <div class="projects">
 
         <article class="section-card project" id="pokeradartcg">
@@ -226,43 +226,6 @@
           </div>
         </article>
 
-        <article class="section-card project" id="traineracademy">
-          <img class="shot" src="assets/traineracademy.png" alt="Trainer Academy preview" />
-          <div>
-            <h3>Trainer Academy</h3>
-            <div class="tag">Pokémon VGC analytics · Final degree project, kept in production · Oct 2024 – present</div>
-            <p>Collects and analyzes competitive Pokémon matches to produce statistics, a damage calculator and an AI turn assistant.</p>
-            <ul>
-              <li>React + Node/Express app, containerized with multi-stage Docker builds.</li>
-              <li>Two Cloud Run services with Cloud Build CI/CD from the main branch.</li>
-              <li>BigQuery for match data; Redis and Cloud Storage caching; Firebase authentication.</li>
-              <li>Python/FastAPI ML service (XGBoost, 229 features) behind the turn assistant, plus a Showdown browser extension.</li>
-            </ul>
-            <div class="chips">
-              <span class="chip">React</span><span class="chip">Node.js</span><span class="chip">Docker</span><span class="chip">Google Cloud Run</span><span class="chip">Cloud Build</span><span class="chip">BigQuery</span><span class="chip">FastAPI</span>
-            </div>
-            <div class="arch">
-              <h4>How it ships and runs</h4>
-              <div class="flow">
-                <span class="node">git push (main)</span><span class="arrow">→</span>
-                <span class="node">Cloud Build</span><span class="arrow">→</span>
-                <span class="node">Docker image</span><span class="arrow">→</span>
-                <span class="node alt">Cloud Run</span>
-              </div>
-              <div class="flow">
-                <span class="node">Showdown replays</span><span class="arrow">→</span>
-                <span class="node">Node parser</span><span class="arrow">→</span>
-                <span class="node">BigQuery</span><span class="arrow">→</span>
-                <span class="node">ML service (FastAPI)</span><span class="arrow">→</span>
-                <span class="node alt">turn assistant</span>
-              </div>
-            </div>
-            <div class="links">
-              <a class="link-btn" href="https://traineracademy.xyz" target="_blank" rel="noopener">🌐 traineracademy.xyz</a>
-            </div>
-          </div>
-        </article>
-
         <article class="section-card project" id="vaultwatch">
           <img class="shot" src="assets/vaultwatch.jpg" alt="VaultWatch" />
           <div>
@@ -293,6 +256,40 @@
               </div>
             </div>
             <div class="links"><a class="link-btn" href="https://play.google.com/store/apps/details?id=com.pablorub.vaultwatch" target="_blank" rel="noopener">▶ Google Play</a></div>
+          </div>
+        </article>
+
+        <article class="section-card project" id="traineracademy">
+          <img class="shot" src="assets/traineracademy.png" alt="Trainer Academy preview" />
+          <div>
+            <h3>Trainer Academy</h3>
+            <div class="tag">Pokémon VGC analytics · Final degree project · Oct 2024 – Nov 2026 · Retired</div>
+            <p>Collected and analyzed competitive Pokémon matches to produce statistics, a damage calculator and an AI turn assistant. It ran in production until it was retired in November 2026.</p>
+            <ul>
+              <li>React + Node/Express app, containerized with multi-stage Docker builds.</li>
+              <li>Cloud Run services (web app and ML) with Cloud Build CI/CD.</li>
+              <li>BigQuery with 870,000+ match replays; Cloud Storage caching; Firebase authentication.</li>
+              <li>Python/FastAPI ML service (XGBoost, 229 features) behind the turn assistant, plus a Showdown browser extension.</li>
+            </ul>
+            <div class="chips">
+              <span class="chip">React</span><span class="chip">Node.js</span><span class="chip">Docker</span><span class="chip">Google Cloud Run</span><span class="chip">Cloud Build</span><span class="chip">BigQuery</span><span class="chip">FastAPI</span>
+            </div>
+            <div class="arch">
+              <h4>How it shipped and ran</h4>
+              <div class="flow">
+                <span class="node">git push (main)</span><span class="arrow">→</span>
+                <span class="node">Cloud Build</span><span class="arrow">→</span>
+                <span class="node">Docker image</span><span class="arrow">→</span>
+                <span class="node alt">Cloud Run</span>
+              </div>
+              <div class="flow">
+                <span class="node">Showdown replays</span><span class="arrow">→</span>
+                <span class="node">Node parser</span><span class="arrow">→</span>
+                <span class="node">BigQuery</span><span class="arrow">→</span>
+                <span class="node">ML service (FastAPI)</span><span class="arrow">→</span>
+                <span class="node alt">turn assistant</span>
+              </div>
+            </div>
           </div>
         </article>
 
